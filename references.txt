@@ -1,0 +1,2 @@
+https://www.analyticsvidhya.com/blog/2020/01/link-prediction-how-to-predict-your-future-connections-on-facebook/
+https://towardsdatascience.com/node2vec-explained-graphically-749e49b7eb6b
